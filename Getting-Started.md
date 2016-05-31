@@ -1,4 +1,4 @@
-## Installation
+# Installation
 
 1. Install Crystal
 
@@ -27,3 +27,9 @@ dependencies:
     branch: master
 ```
 and run `shards update`.
+
+## Usage
+
+1. build the app `crystal build --release src/app.cr`
+2. run with `./app`
+3. visit http://0.0.0.0:3000/
